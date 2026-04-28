@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+data/raw/*.csv
+data/processed/*.csv
+database/*.sqlite
+database/*.db
+models/*.joblib
+models/*.json
+models/*.csv
+
+!.gitkeep
